@@ -1,0 +1,16 @@
+body{
+  padding: 25px;
+}
+.food-pic{
+  width: 25em;
+}
+.divider{
+  justify-content: left;
+  display: flex;
+}
+.ingredient-box{
+  margin-left: 3em;
+}
+h4{
+  margin-top: 0%;
+}
