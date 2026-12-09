@@ -1,9 +1,14 @@
 body{
   padding: 25px;
+  background-color: #53777A;
+  color: #ECD078;
+
 }
 .food-pic{
   width: 25em;
 }
+
+/* divide div into two */
 .divider{
   justify-content: left;
   display: flex;
@@ -11,6 +16,40 @@ body{
 .ingredient-box{
   margin-left: 3em;
 }
+h1{
+  text-decoration: underline;
+  font-style: bold;
+  font-family: "Sofia", cursive;
+  font-size: 3em;
+}
+h2,h3{
+  text-decoration: underline;
+  font-weight: bold;
+}
+h3{
+  font-size: 2em;
+}
 h4{
   margin-top: 0%;
+  font-size: 18px;
+}
+ul{
+  list-style-type: circle;
+}
+ol {
+  list-style-type: upper-roman;
+  margin-top: 0%;
+}
+.steps{
+  margin-top: 10px;
+  margin-bottom: 0%;
+}
+a{
+  color: #ECD078;
+}
+a:hover,h1:hover{
+  color: white;
+}
+em{
+  color: white;
 }
