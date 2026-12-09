@@ -1,20 +1,31 @@
 <!DOCTYPE html>
 <html>
+  <!-- header -->
   <head>
     <title>Recipe Page</title>
+    <!-- google font stylesheets links-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Sofia&display=swap" rel="stylesheet">
+    
+    <!-- css page link -->
     <link rel="stylesheet" href="styles.css" />
   </head>
+
+  <!-- body -->
   <body>
-      <h1>KENYAN FOODS ARCHIVE</h1>
-      <p>Welcome to your home of local food recipes:</p>
-      <h2>Dishes:</h2>
-      <ul>
-        <li>Chapati</li>
-        <li>Nyama Choma</li>
-        <li>Eggs</li>
+      <h1 id="top">KENYAN FOODS ARCHIVE</h1>
+      <h2>Dishes</h2>
+      <ul id="dish-list">
+        <li><a href="#chapati">Chapati</a></li>
+        <li><a href="#nyama">Nyama Choma</a></li>
+        <li><a href="#eggs">Fried Eggs</a></li>
       </ul>
+
+       <!-- chapati code section -->
       <section>
-        <h3>Chapati</h3>
+        <h3 id="chapati">Chapati</h3>
+        <!-- divider to implemnent flex box -->
         <div class="divider">
           <img class="food-pic" src="https://swahilifood.com/wp-content/uploads/chapati.webp" alt="chapati image" />
             <div class="ingredient-box">
@@ -27,7 +38,7 @@
               </ul>
             </div>
         </div>
-        <h4>STEPS</h4>
+        <h4 class="steps">STEPS</h4>
         <ol>
           <li>boil a jug of water.</li>
           <li>add flour to the basin and add the hot water while mixing
@@ -39,8 +50,10 @@
         </ol>
         <p>best served with <em>beans</em></p>
       </section>
+
+      <!-- nyama code section -->
       <section>
-        <h3>Nyama Fry</h3>
+        <h3 id="nyama">Nyama Fry</h3>
         <div class="divider">
           <img class="food-pic" src="https://www.umami.recipes/api/image/recipes/Xy1o07EHbTG6fzhmb83S/images/3KPzuNljOA28kad96ZiULg?w=640&q=75" alt="nyama fry" />
             <div class="ingredient-box">
@@ -55,7 +68,7 @@
               </ul>
             </div>
         </div>
-        <h4>STEPS</h4>
+        <h4 class="steps">STEPS</h4>
         <ol>
           <li>boil the beef till tinder.</li>
           <li>pour out the water.</li>
@@ -66,8 +79,10 @@
         </ol>
         <p>best served with <em>ugali</em></p>
       </section>
+
+      <!-- egg code section -->
       <section>
-        <h3>Eggs</h3>
+        <h3 id="eggs">Fried Eggs</h3>
         <div class="divider">
           <img class="food-pic" src="https://www.myactivekitchen.com/wp-content/uploads/2015/06/fish-and-egg-stew-1-e1489877579145.jpg" alt="" />
             <div class="ingredient-box">
@@ -81,7 +96,7 @@
               </ul>
             </div>
         </div>
-        <h4>STEPS</h4>
+        <h4 class="steps">STEPS</h4>
         <ol>
           <li>break the 3 egg yorks ina cup and use a spoon to scramble till mixed. </li>
           <li>add oil to the frying pan.</li>
@@ -92,6 +107,7 @@
           <li>cook for atleast 2-3 minutes till the egg hardens enough.</li>
         </ol>
         <p>best served with <em>ugali</em></p>
-      </section>   
+      </section> 
+      <p>back to <a href="#top">top</a></p>
   </body>
 </html>
